@@ -1,0 +1,2 @@
+Welcome to the RC-s wiki!
+I am a direct supplier of research chemicals and for many years specialized in the research, export and manufacture of pharmaceutical intermediates. Our products are in very high purity and quality. Above all, its efficiency is very good. We have an excellent technical team and a precision lab to ensure that our technical updates are made on time to create new business value for our customers.
